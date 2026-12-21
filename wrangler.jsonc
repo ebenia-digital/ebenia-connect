@@ -2,6 +2,12 @@
   "name": "ebenia-connect-api",
   "main": "src/index.js",
   "compatibility_date": "2026-12-01",
-  "workers_dev": true
-  // Add d1_databases binding DB with the actual database ID before deployment.
+  "workers_dev": true,
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "ebenia-connect-test",
+      "database_id": "c0b950b2-7234-49ac-af09-066df0a18b11"
+    }
+  ]
 }
